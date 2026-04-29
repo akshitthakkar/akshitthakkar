@@ -3,7 +3,7 @@
 **Full Stack Developer in the Making · Open Source Enthusiast · Lifelong Learner**
 
 ```
-💻 
+💻 <building the web, one commit at a time />
 ```
 
 ![Open to Collaborate](https://img.shields.io/badge/Open%20to-Collaborate-0e8a16?style=flat-square)
@@ -55,10 +55,8 @@ I'm a passionate web development student focused on building clean, functional f
 
 ## 🤝 Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_USERNAME)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/YOUR_USERNAME)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://YOUR_PORTFOLIO_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/akshitthakkar1)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:akshitthakkar8@gmail.com)
 
 ---
 
