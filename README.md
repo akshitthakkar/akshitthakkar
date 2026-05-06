@@ -1,5 +1,4 @@
 # 👋 Hi, I'm Akshit Thakkar
-
 **Full Stack Developer in the Making · Open Source Enthusiast · Lifelong Learner**
 
 ```
@@ -25,23 +24,59 @@ I'm a passionate web development student focused on building clean, functional f
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
 
 ---
 
 ## 📌 Featured projects
 
+### 🍕 Dominos Food Ordering System
+> Full-stack food ordering app built with Python — features user authentication, a dynamic cart, and automatic bill calculation. Backend powered by SQLite with OOP design patterns throughout.
+
+`Python` `SQLite` `HTML` `CSS` `Tailwind CSS` `OOP`
+
+**Highlights:**
+- 🔐 User signup & login with secure credential storage via SQLite
+- 🛒 Add items to cart by number, dynamic total computation
+- 🎨 Responsive frontend built with HTML, CSS & Tailwind CSS
+- 🧱 Clean OOP architecture using classes, dictionaries & file handling
+
+---
+
+### 📋 Student Management Dashboard
+> Browser-based CRUD dashboard to manage student records — no page reloads. Built purely with vanilla JavaScript and JSON-based data handling.
+
+`HTML` `CSS` `JavaScript` `JSON` `DOM API`
+
+**Highlights:**
+- ➕ Add, ✏️ Update, 🗑️ Delete, and 👁️ View student records
+- ⚡ Dynamic DOM manipulation — real-time updates without refresh
+- ✅ Form validation to maintain clean and accurate data
+- 📱 Fully responsive layout across all screen sizes
+
+---
+
 ### 🌐 Portfolio Website
 > Personal portfolio built with HTML, CSS & JS — fully responsive and deployed.
+
 `HTML` `CSS` `JavaScript`
+
+---
 
 ### 🗃️ Student Database Manager
 > Python CLI app to manage student records using SQL — CRUD operations with file export.
+
 `Python` `SQL`
+
+---
 
 ### 🤝 Open Source Contributions
 > Actively contributing bug fixes, docs improvements, and features to public repositories.
+
 `Open Source` `Git`
 
 ---
