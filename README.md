@@ -1,4 +1,5 @@
 # 👋 Hi, I'm Akshit Thakkar
+
 **Full Stack Developer in the Making · Open Source Enthusiast · Lifelong Learner**
 
 ```
@@ -20,7 +21,12 @@ I'm a passionate web development student focused on building clean, functional f
 ## 🛠️ Tech stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -34,7 +40,25 @@ I'm a passionate web development student focused on building clean, functional f
 
 ## 📌 Featured projects
 
+### 🤖 AI Document Analysis Platform
+
+> Microservice-based platform for uploading PDFs, indexing them for retrieval-augmented generation (RAG), and chatting with them over an LLM (Gemini). Five FastAPI services, Postgres, Redis, and RabbitMQ, all containerized with Docker.
+
+`Python` `FastAPI` `PostgreSQL` `Redis` `RabbitMQ` `Celery` `Docker` `JWT`
+
+**Highlights:**
+- 🧩 Microservices architecture — gateway, auth, document, chat, and AI-worker services communicating over REST
+- 🔐 Stateless JWT authentication, verified independently by every service
+- ⚙️ Background job processing via Celery + RabbitMQ for document embedding
+- 🗂️ PostgreSQL for structured storage, Redis for caching/session/rate-limiting
+- 🐳 Fully containerized with Docker Compose for one-command local setup
+
+[View repo →](https://github.com/akshitthakkar/Ai-Document-Analysis)
+
+---
+
 ### 🍕 Dominos Food Ordering System
+
 > Full-stack food ordering app built with Python — features user authentication, a dynamic cart, and automatic bill calculation. Backend powered by SQLite with OOP design patterns throughout.
 
 `Python` `SQLite` `HTML` `CSS` `Tailwind CSS` `OOP`
@@ -45,9 +69,12 @@ I'm a passionate web development student focused on building clean, functional f
 - 🎨 Responsive frontend built with HTML, CSS & Tailwind CSS
 - 🧱 Clean OOP architecture using classes, dictionaries & file handling
 
+[View repo →](https://github.com/akshitthakkar/Dominos-Food-Ordering-System)
+
 ---
 
 ### 📋 Student Management Dashboard
+
 > Browser-based CRUD dashboard to manage student records — no page reloads. Built purely with vanilla JavaScript and JSON-based data handling.
 
 `HTML` `CSS` `JavaScript` `JSON` `DOM API`
@@ -61,6 +88,7 @@ I'm a passionate web development student focused on building clean, functional f
 ---
 
 ### 🌐 Portfolio Website
+
 > Personal portfolio built with HTML, CSS & JS — fully responsive and deployed.
 
 `HTML` `CSS` `JavaScript`
@@ -68,6 +96,7 @@ I'm a passionate web development student focused on building clean, functional f
 ---
 
 ### 🗃️ Student Database Manager
+
 > Python CLI app to manage student records using SQL — CRUD operations with file export.
 
 `Python` `SQL`
@@ -75,6 +104,7 @@ I'm a passionate web development student focused on building clean, functional f
 ---
 
 ### 🤝 Open Source Contributions
+
 > Actively contributing bug fixes, docs improvements, and features to public repositories.
 
 `Open Source` `Git`
